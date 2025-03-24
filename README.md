@@ -2,6 +2,7 @@
   <a href="https://github.com/rkholoniuk">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rkholoniuk&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" />
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkholoniuk&layout=compact&theme=tokyonight" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=rkholoniuk&theme=tokyonight&hide_border=true" />
   </a>
   
   <br/>
