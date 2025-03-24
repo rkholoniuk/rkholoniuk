@@ -48,7 +48,6 @@
 
   <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Nomad-FF5722?style=flat-square&logo=firebase&logoColor=white" />
   &nbsp;&nbsp;&nbsp;
   
 
@@ -62,10 +61,10 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/-Polars-CD792C?style=flat-square&logo=polars&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Nomad-FF5722?style=flat-square&logo=nomad&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white" />
   <img src="https://img.shields.io/badge/-Apache_Iceberg-0082C9?style=flat-square&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/-dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/-Dagster-6933FF?style=flat-square&logo=dagster&logoColor=white" />
   &nbsp;&nbsp;&nbsp;
   
